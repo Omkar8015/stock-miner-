@@ -1,0 +1,2 @@
+# stock-miner-
+college project 
